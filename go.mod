@@ -1,3 +1,3 @@
-module syncpool
+module gosync
 
 go 1.24.3
